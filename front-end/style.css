@@ -1,0 +1,118 @@
+/* Reset básico e fonte */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    text-align: center;
+    color: #1c1e21;
+}
+
+/* Estilos do Formulário */
+#form-tarefa {
+    display: flex;
+    gap: 10px; /* Espaço entre os itens */
+    margin-bottom: 20px;
+}
+
+#form-tarefa input[type="text"] {
+    flex: 1; /* Faz os inputs crescerem para preencher o espaço */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+#form-tarefa button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#form-tarefa button:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos da Lista de Tarefas */
+#lista-tarefas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-tarefas li {
+    display: flex;
+    justify-content: space-between; /* Itens (texto e botões) em lados opostos */
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+#lista-tarefas li:last-child {
+    border-bottom: none;
+}
+
+/* Estilo do texto da tarefa */
+#lista-tarefas li span {
+    font-size: 1.1em;
+}
+
+/* Estilo dos botões de ação */
+#lista-tarefas li div {
+    display: flex;
+    gap: 10px;
+}
+
+#lista-tarefas li button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.btn-deletar {
+    background-color: #dc3545;
+    color: white;
+}
+.btn-deletar:hover {
+    background-color: #c82333;
+}
+
+.btn-concluir {
+    background-color: #28a745;
+    color: white;
+}
+.btn-concluir:hover {
+    background-color: #218838;
+}
+
+/* Classe especial para tarefas concluídas */
+li.concluida span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li.concluida .btn-concluir {
+    background-color: #ffc107; /* Botão fica amarelo (Desfazer) */
+    color: #333;
+}
+li.concluida .btn-concluir:hover {
+    background-color: #e0a800;
+}
